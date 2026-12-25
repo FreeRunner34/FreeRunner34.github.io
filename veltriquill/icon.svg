@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Veltriquill — an escort threading two timelines</title>
+  <defs>
+    <radialGradient id="night" cx=".46" cy=".42" r=".69">
+      <stop stop-color="#25438f"/><stop offset=".53" stop-color="#111c50"/><stop offset="1" stop-color="#030617"/>
+    </radialGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#294fe3" stop-opacity=".65"/><stop offset="1" stop-color="#27398f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="afterburn">
+      <stop stop-color="#ff6423" stop-opacity=".43"/><stop offset="1" stop-color="#c12d62" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ion" x2=".1" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".19" stop-color="#98ffff"/><stop offset=".53" stop-color="#10eafd"/>
+      <stop offset=".8" stop-color="#2c83ff"/><stop offset="1" stop-color="#6935eb"/>
+    </linearGradient>
+    <linearGradient id="tide" x2=".9" y2=".55">
+      <stop stop-color="#10dcff"/><stop offset=".47" stop-color="#1f7bfd"/><stop offset="1" stop-color="#352190"/>
+    </linearGradient>
+    <linearGradient id="ember" x1=".92" y1=".05" x2=".23" y2="1">
+      <stop stop-color="#fffdb6"/><stop offset=".22" stop-color="#ffdf57"/><stop offset=".57" stop-color="#ff8221"/>
+      <stop offset=".83" stop-color="#ff4835"/><stop offset="1" stop-color="#ff2462"/>
+    </linearGradient>
+    <linearGradient id="coal" x1=".8" x2=".2" y2="1">
+      <stop stop-color="#ffb623"/><stop offset=".58" stop-color="#f34027"/><stop offset="1" stop-color="#9e124e"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" x2="1" y2=".35">
+      <stop stop-color="#65baff"/><stop offset=".58" stop-color="#effbff"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="hull" x1=".5" x2=".9" y2="1">
+      <stop stop-color="#e9fcff"/><stop offset=".49" stop-color="#6cacff"/><stop offset="1" stop-color="#5157c6"/>
+    </linearGradient>
+    <linearGradient id="exhaust" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".22" stop-color="#fff9ab"/><stop offset=".57" stop-color="#ffb31a"/><stop offset="1" stop-color="#ff4c25"/>
+    </linearGradient>
+    <linearGradient id="catch" x2=".91" y2=".41">
+      <stop stop-color="#fff" stop-opacity="0"/><stop offset=".54" stop-color="#fff" stop-opacity=".69"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#night)"/>
+  <circle cx="314" cy="346" r="450" fill="url(#haze)"/>
+  <circle cx="714" cy="657" r="386" fill="url(#afterburn)"/>
+  <g transform="rotate(39 512 512)">
+    <path fill="#63baff" opacity=".31" d="M166 556l4 22-4 182-4-22zm148-532 3 27-3 129-3-26zm509 158 3 29-3 156-3-27z"/>
+    <path fill="#ffaa4d" opacity=".46" d="M810 566l3 17-3 162-3-18zM657 814l2 31-2 124-3-21zM362 725l2 27-2 156-2-25z"/>
+    <g fill="#ecffff">
+      <circle cx="183" cy="392" r="4"/><circle cx="250" cy="188" r="3.5"/><circle cx="96" cy="545" r="3"/>
+      <circle cx="803" cy="436" r="4"/><circle cx="743" cy="775" r="3"/><circle cx="402" cy="926" r="5"/>
+      <circle cx="830" cy="542" r="2"/><circle cx="897" cy="470" r="2"/><circle cx="607" cy="107" r="3"/>
+    </g>
+  </g>
+  <g id="plume" transform="rotate(39 512 512)">
+    <!-- The cool edge folds back on itself. The break in each vane points at the engine. -->
+    <path fill="#070f32" stroke="#070f32" stroke-width="28" stroke-linejoin="round" d="M552 33Q315 135 245 349L274 402 230 373Q214 456 231 536L299 602 247 580Q284 696 432 791L467 646 513 575 559 646 594 791Q753 715 782 555L727 593 792 505Q796 427 764 340L715 392 741 309Q681 161 552 33Z"/>
+    <path fill="url(#ion)" d="M552 33Q315 135 245 349L333 468 230 373Q214 456 231 536L347 630 247 580Q284 696 432 791L459 645 300 565 402 431Q442 225 552 33Z"/>
+    <path fill="url(#tide)" d="M431 790L346 665 247 580Q291 709 431 790ZM231 536L302 561 378 465 230 373 333 468ZM245 349L338 399 552 33Q415 181 337 315Z"/>
+    <path fill="#beffff" d="M552 33Q315 135 245 349L265 338Q330 158 552 33ZM230 373L243 385Q227 445 231 536Q215 457 230 373Z"/>
+    <path fill="#73ffff" d="M552 33L402 431 304 560 376 428Z"/>
+    <path fill="url(#ember)" d="M552 33Q681 161 741 309L679 434 764 340Q796 427 792 505L687 632 782 555Q753 715 594 791L567 645 726 565 624 431Q590 203 552 33Z"/>
+    <path fill="url(#coal)" d="M594 791L685 670 782 555Q753 715 594 791ZM792 505L725 559 649 461 764 340 679 434ZM741 309L687 370 552 33Q628 158 675 287Z"/>
+    <path fill="#fff5b1" d="M552 33Q681 161 741 309L719 300Q669 163 552 33ZM764 340L752 353Q780 407 792 505Q798 437 764 340Z"/>
+    <path fill="#ffef80" d="M552 33L624 431 724 562 651 422Z"/>
+    <path fill="url(#catch)" d="M246 346L335 463 237 382 353 497ZM688 424L764 340 662 486Z"/>
+    <path fill="#9dffff" d="M289 305L372 192 402 162 340 249Z"/>
+    <!-- The center trail forms the quill of the plume. -->
+    <path fill="url(#exhaust)" d="M475 608H551L509 1005Z"/>
+    <path fill="#ffb032" d="M420 674L451 691 462 881ZM605 674L574 691 561 881Z"/>
+    <path fill="#fffbdf" d="M475 608H551L510 816Z"/>
+    <path fill="#ff9963" d="M445 897L452 921 452 967 445 936ZM573 883L586 844 580 891 571 916Z"/>
+    <!-- Exposed foil and the central pilot. -->
+    <path fill="#070f32" stroke="#070f32" stroke-width="24" stroke-linejoin="round" d="M525 228L588 422 703 568 569 538 553 599 473 599 456 538 322 568 438 422Z"/>
+    <path fill="url(#steel)" d="M525 228L438 422 322 568 456 538 473 599 518 562Z"/>
+    <path fill="url(#hull)" d="M525 228L588 422 703 568 569 538 553 599 514 559Z"/>
+    <path fill="#4470cd" d="M322 568L438 422 457 482Z"/>
+    <path fill="#defaff" d="M703 568L577 482 588 422Z"/>
+    <path fill="#0a194e" d="M519 350L555 464 515 523 473 464Z"/>
+    <path fill="#13ddff" d="M518 371L517 495 488 463Z"/>
+    <path fill="#1b7ef0" d="M518 371L542 462 517 495Z"/>
+    <path fill="#f6ffff" d="M456 538L514 559 569 538 553 599 473 599Z"/>
+    <path fill="#5aa3ff" d="M469 570L557 570 553 586 473 586Z"/>
+    <path fill="#193675" d="M485 571H541L539 586H488Z"/>
+    <path fill="#ffec93" d="M490 578H536L534 586H492Z"/>
+  </g>
+</svg>
